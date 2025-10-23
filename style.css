@@ -1,0 +1,208 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Baloo 2', cursive;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: #f0fbe3;
+    color: #2f4f2f;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main, section, .trilhas {
+    flex: 1;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #a9d483;
+    border-bottom: 4px solid #2f4f2f;
+    height: 90px; /* 🔹 altura igual à do site principal */
+    box-sizing: border-box;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+header .logo img {
+    height: 50px;
+}
+
+header h1 {
+    font-size: 24px;
+    color: #2f4f2f;
+}
+
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+header nav a {
+    margin: 5px 8px;
+    text-decoration: none;
+    color: #2f4f2f;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+header nav a:hover {
+    transform: translateY(-3px);
+    background-color: rgba(255,255,255,0.5);
+}
+
+header nav .btn-admin {
+    background-color: #ff914d;
+    color: #fff;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header nav .btn-admin:hover {
+    background-color: #ff7a26;
+    transform: scale(1.05);
+}
+
+/* Banner */
+.banner {
+    background: url("images/banner.jpg") center/cover no-repeat;
+    color: #2f4f2f;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.banner h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+.banner .btn {
+    background-color: #ffcc29;
+    color: #2f4f2f;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.banner .btn:hover {
+    background-color: #ffa931;
+}
+
+/* Trilhas */
+.trilhas {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.trilhas h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #4d4d4d;
+}
+
+/* Cards de Árvores */
+.arvores-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.arvore-card {
+    background-color: #fff7d1;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.arvore-card:hover {
+    transform: scale(1.05) rotate(-1deg);
+}
+
+.arvore-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.arvore-card h3 {
+    margin: 12px 0;
+    color: #2f4f2f;
+    font-size: 20px;
+}
+
+.arvore-card p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.arvore-card a {
+    background-color: #2f7f2f;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.arvore-card a:hover {
+    background-color: #228b22;
+}
+
+footer {
+    background: #a9d483;
+    border-top: 4px solid #2f4f2f;
+    color: #2f4f2f;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+    .arvores-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}

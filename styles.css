@@ -1,0 +1,111 @@
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #a9d483;
+    border-bottom: 4px solid #2f4f2f;
+    height: 90px; /* 🔹 altura igual à do site principal */
+    box-sizing: border-box;
+}
+
+header h1 {
+    font-size: 24px;
+    text-shadow: 1px 1px #ffffff;
+}
+
+.admin-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.admin-section h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #2f4f2f;
+    text-shadow: 1px 1px #fff;
+}
+
+form {
+    background-color: #fff7d1;
+    border: 3px solid #2f4f2f;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    border: 2px solid #a9d483;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #ffffffcc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #2f7f2f;
+    background-color: #fafff2;
+    box-shadow: 0 0 8px rgba(47,127,47,0.3);
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+button {
+    background-color: #ff914d;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+button:hover {
+    background-color: #ff7a26;
+    transform: scale(1.05);
+}
+
+footer {
+    background: #a9d483;
+    border-top: 4px solid #2f4f2f;
+    color: #2f4f2f;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+    margin-top: auto;
+    font-family: 'Baloo 2', cursive;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    form {
+        width: 90%;
+        padding: 25px;
+    }
+
+    button {
+        font-size: 16px;
+    }
+}
